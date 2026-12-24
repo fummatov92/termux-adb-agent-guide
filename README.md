@@ -23,5 +23,6 @@ Foydalanuvchi telefonda qo'lda fayl qidirib, `mv` / `cp` buyruqlarini yozib o'ti
 
 ## 📚 Hujjatlar Ro'yxati
 - **[AGENT_PLAYBOOK.md](AGENT_PLAYBOOK.md)** — AI agent uchun qat'iy ish tartibi, xavfsizlik qoidalari va tayyor `adb` buyruqlari.
+- **[UI_AUTOMATION.md](UI_AUTOMATION.md)** — Ilovalarni ochish, ekranni o'qish (`uiautomator` / `screencap`), bosish (`input tap`) va `--remote-control` qo'llanmasi.
 - **[ADB_SETUP.md](ADB_SETUP.md)** — Termux, `proot-distro` Ubuntu va Wireless Debugging ni bir marta sozlash qo'llanmasi.
 - **[TROUBLESHOOTING.md](TROUBLESHOOTING.md)** — Ulanish uzilishi, `Permission denied` va `MIUI/HyperOS` muammolari yechimi.
